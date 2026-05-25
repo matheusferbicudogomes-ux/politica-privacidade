@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade — Aventura de Segurança</title>
+<meta name="description" content="Política de Privacidade do aplicativo Aventura de Segurança, em conformidade com a LGPD.">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    color: #1f2937;
+    background: #f9fafb;
+    margin: 0;
+    padding: 24px 16px;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px 32px;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05), 0 1px 2px rgba(0,0,0,0.03);
+  }
+  h1 {
+    font-size: 1.875rem;
+    margin: 0 0 4px;
+    color: #111827;
+    line-height: 1.3;
+  }
+  .subtitle {
+    font-size: 1.125rem;
+    color: #4b5563;
+    margin: 0 0 8px;
+    font-weight: 500;
+  }
+  .last-update {
+    font-size: 0.875rem;
+    color: #6b7280;
+    font-style: italic;
+    margin: 0 0 32px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  h2 {
+    font-size: 1.25rem;
+    color: #111827;
+    margin: 32px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #f3f4f6;
+  }
+  p { margin: 0 0 12px; }
+  ul {
+    padding-left: 20px;
+    margin: 8px 0 16px;
+  }
+  li { margin-bottom: 6px; }
+  strong { color: #111827; }
+  .highlight {
+    background: #fef3c7;
+    border-left: 4px solid #f59e0b;
+    padding: 12px 16px;
+    border-radius: 4px;
+    margin: 12px 0;
+  }
+  .info-box {
+    background: #eff6ff;
+    border-left: 4px solid #3b82f6;
+    padding: 12px 16px;
+    border-radius: 4px;
+    margin: 12px 0;
+  }
+  a {
+    color: #2563eb;
+    word-break: break-all;
+  }
+  code {
+    background: #f3f4f6;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    font-family: "SF Mono", Monaco, Consolas, monospace;
+  }
+  footer {
+    text-align: center;
+    color: #6b7280;
+    font-size: 0.875rem;
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #e5e7eb;
+  }
+  @media (max-width: 600px) {
+    body { padding: 12px 8px; }
+    main { padding: 24px 20px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.125rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Política de Privacidade</h1>
+  <p class="subtitle">Aventura de Segurança</p>
+  <p class="last-update">Última atualização: 24 de maio de 2026</p>
+
+  <h2>1. Identificação do Aplicativo e do Responsável</h2>
+  <p><strong>Nome do aplicativo:</strong> Aventura de Segurança</p>
+  <p><strong>Descrição:</strong> Aplicativo educacional infantil desenvolvido em Flutter, voltado à conscientização sobre prevenção de queimaduras.</p>
+  <p><strong>Responsável pelo desenvolvimento:</strong> Projeto acadêmico da disciplina de Desenvolvimento de Software, sob orientação do Prof. Dr. Elvio Gilberto da Silva — 1º Semestre de 2026.</p>
+  <p><strong>Público-alvo:</strong> Crianças em idade escolar, com uso supervisionado por pais, responsáveis ou educadores.</p>
+
+  <h2>2. Canal de Contato para Dúvidas sobre Privacidade</h2>
+  <p>Para quaisquer dúvidas, solicitações ou esclarecimentos relacionados a esta Política de Privacidade, entre em contato por meio do seguinte canal:</p>
+  <div class="info-box">
+    <p style="margin:0"><strong>E-mail:</strong> <a href="mailto:marcos.25110627@alunos.unisagrado.edu.br">marcos.25110627@alunos.unisagrado.edu.br</a></p>
+  </div>
+  <p>O responsável se compromete a responder às solicitações em até 15 (quinze) dias úteis.</p>
+
+  <h2>3. Coleta de Dados Pessoais</h2>
+  <div class="highlight">
+    <p style="margin:0"><strong>O aplicativo Aventura de Segurança NÃO coleta, armazena, transmite ou compartilha quaisquer dados pessoais</strong> de seus usuários.</p>
+  </div>
+  <p>O aplicativo não solicita nome, e-mail, telefone, endereço, localização, fotos, contatos ou qualquer outra informação pessoal identificável.</p>
+  <p>Não há formulários de cadastro, telas de login ou criação de conta no aplicativo.</p>
+
+  <h2>4. Dados Armazenados Localmente</h2>
+  <p>O aplicativo utiliza exclusivamente o mecanismo <code>SharedPreferences</code> (armazenamento chave-valor local) para registrar o progresso do usuário nas fases educativas. Os dados armazenados são:</p>
+  <ul>
+    <li><code>fase_concluida_1</code> (booleano) — indica se a Fase 1 foi concluída.</li>
+    <li><code>fase_concluida_2</code> (booleano) — indica se a Fase 2 foi concluída.</li>
+    <li><code>fase_concluida_3</code> (booleano) — indica se a Fase 3 foi concluída.</li>
+  </ul>
+  <p><strong>Esses dados:</strong></p>
+  <ul>
+    <li>São armazenados exclusivamente no dispositivo do usuário.</li>
+    <li>Não são transmitidos para servidores externos ou terceiros.</li>
+    <li>Não contêm informações pessoais identificáveis.</li>
+    <li>Podem ser apagados a qualquer momento pelo próprio usuário (limpeza de dados do app) ou pelo recurso interno de reset (easter egg).</li>
+  </ul>
+
+  <h2>5. Finalidade do Armazenamento de Dados</h2>
+  <p>Os dados locais armazenados têm como única finalidade:</p>
+  <ul>
+    <li>Registrar o progresso do usuário nas três fases educativas do aplicativo.</li>
+    <li>Garantir a continuidade da experiência ao reabrir o app, preservando quais fases já foram concluídas.</li>
+    <li>Controlar o desbloqueio sequencial das fases (Fase 2 requer conclusão da Fase 1; Fase 3 requer conclusão da Fase 2).</li>
+  </ul>
+
+  <h2>6. Compartilhamento com Terceiros</h2>
+  <p>O aplicativo Aventura de Segurança <strong>NÃO compartilha dados com terceiros</strong>.</p>
+  <ul>
+    <li>Não utiliza qualquer serviço de analytics.</li>
+    <li>Não integra redes de anúncios.</li>
+    <li>Não utiliza SDKs de rastreamento ou ferramentas de monitoramento comportamental.</li>
+    <li>Não realiza chamadas a APIs externas que transmitam dados do usuário.</li>
+  </ul>
+  <div class="info-box">
+    <p style="margin:0"><strong>Observação:</strong> o aplicativo utiliza o pacote <em>google_fonts</em> para carregamento de fontes tipográficas (Baloo2 e Nunito). Esse pacote pode realizar requisições de rede ao Google Fonts para download das fontes. Essas requisições não transmitem dados pessoais do usuário.</p>
+  </div>
+
+  <h2>7. Permissões Solicitadas pelo Aplicativo</h2>
+  <p>O aplicativo solicita as seguintes permissões mínimas:</p>
+  <p><strong>Acesso à Internet:</strong> utilizado exclusivamente para download de fontes tipográficas pelo pacote <code>google_fonts</code> na primeira execução. Nenhuma outra comunicação de rede é realizada.</p>
+  <p><strong>O aplicativo NÃO solicita permissões de:</strong></p>
+  <ul>
+    <li>Câmera ou microfone</li>
+    <li>Localização (GPS)</li>
+    <li>Contatos ou agenda</li>
+    <li>Armazenamento externo (leitura/escrita de arquivos)</li>
+    <li>Identificadores do dispositivo</li>
+    <li>Notificações push</li>
+  </ul>
+
+  <h2>8. Retenção, Armazenamento e Segurança dos Dados</h2>
+  <p><strong>Armazenamento:</strong> todos os dados são armazenados localmente no dispositivo do usuário por meio do mecanismo SharedPreferences do sistema operacional.</p>
+  <p><strong>Retenção:</strong> os dados de progresso permanecem no dispositivo enquanto o aplicativo estiver instalado. São removidos automaticamente quando o aplicativo é desinstalado.</p>
+  <p><strong>Segurança:</strong> como nenhum dado é transmitido para servidores externos, não há risco de vazamento por transmissão de rede. A segurança dos dados locais é garantida pelo sistema operacional do dispositivo (Android/iOS).</p>
+  <p><strong>Exclusão manual:</strong> o usuário pode apagar os dados a qualquer momento por meio de:</p>
+  <ul>
+    <li>Configurações do dispositivo → Aplicativos → Aventura de Segurança → Limpar dados.</li>
+    <li>Recurso interno: 5 toques rápidos na tela de Créditos (easter egg) redefine todo o progresso.</li>
+  </ul>
+
+  <h2>9. Direitos do Usuário</h2>
+  <p>Em conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018), informamos que:</p>
+  <ul>
+    <li>O aplicativo não coleta dados pessoais, portanto não há dados pessoais a serem corrigidos, exportados ou excluídos.</li>
+    <li>Os dados de progresso armazenados localmente podem ser excluídos pelo próprio usuário conforme descrito na Seção 8.</li>
+    <li>Caso o usuário ou responsável legal tenha qualquer dúvida ou solicitação, poderá entrar em contato pelo canal indicado na Seção 2.</li>
+  </ul>
+
+  <h2>10. Procedimento de Exclusão de Conta</h2>
+  <p>O aplicativo Aventura de Segurança <strong>não possui sistema de login, cadastro ou criação de conta</strong>. Portanto, não existe procedimento de exclusão de conta.</p>
+  <p>A remoção completa de todos os dados associados ao aplicativo ocorre automaticamente com a desinstalação do app do dispositivo.</p>
+
+  <h2>11. Informações sobre Público Infantil e Adolescente</h2>
+  <p>O aplicativo Aventura de Segurança foi desenvolvido especificamente para o público infantil, com conteúdo educativo sobre segurança e prevenção de queimaduras.</p>
+  <p>Em atenção ao Estatuto da Criança e do Adolescente (ECA — Lei nº 8.069/1990) e à LGPD:</p>
+  <ul>
+    <li>O aplicativo não coleta dados pessoais de crianças ou adolescentes.</li>
+    <li>Não há mecanismos de interação social, chat, comentários ou compartilhamento.</li>
+    <li>Não são exibidos anúncios de qualquer natureza.</li>
+    <li>Não há compras dentro do aplicativo (in-app purchases).</li>
+    <li>Todo o conteúdo é educativo e apropriado para a faixa etária.</li>
+    <li>Recomenda-se que o uso do aplicativo seja feito sob supervisão de um adulto responsável.</li>
+  </ul>
+
+  <h2>12. Alterações nesta Política de Privacidade</h2>
+  <p>Esta Política de Privacidade poderá ser atualizada periodicamente para refletir mudanças no aplicativo ou em legislações aplicáveis.</p>
+  <p>Quaisquer alterações significativas serão comunicadas por meio de atualização do aplicativo nas lojas de distribuição (Google Play Store / Apple App Store).</p>
+
+  <footer>
+    <p><strong>Data da última atualização:</strong> 24 de maio de 2026</p>
+  </footer>
+
+</main>
+</body>
+</html>
